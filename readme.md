@@ -23,7 +23,7 @@
 
 ---
 ## 🛠️ My Web Apps / Products
-- 📖 **[Study# (Voton Study Sharp)](https://sharp-voton.lovable.app)**
+- 📖 **[Study# (Voton Study Sharp)](https://sharp.voton.app)**
   - 「学習のすべてを、ひとつに。」をコンセプトにした学習管理Webアプリケーション。
 
 ## 🛠️ Tech Stack & Learning
